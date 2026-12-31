@@ -1,0 +1,10 @@
+{
+  "schema": "PHYSMAT_OPEN_CORE_MANIFEST_V3",
+  "id": "bioinfo_zero_alloc_wasm",
+  "pkg_name": "bioinfo-zero-alloc-wasm",
+  "wasm_file": "bioinfo_zero_alloc_wasm.wasm",
+  "wasm_bytes": 2176,
+  "wasm_sha256": "e5e2e5478de214add3c88cb40d3cac96af40c475d376d699f961818ffc329db6",
+  "zero_imports": true,
+  "sterile_leaks": 0
+}
